@@ -5,7 +5,17 @@ Python + Tkinter 로 만들었고, 네트워크를 쓰지 않고 동작합니다
 
 탭 구성: ① 파일 변환 · ② 폴더 일괄 · ③ 고급 옵션 · ④ 환경 점검 (+ 하단 CLI 명령 미리보기)
 
+## 다운로드
+
+[![Release](https://img.shields.io/github/v/release/SoonchanGwon/markitdown-studio?label=download)](https://github.com/SoonchanGwon/markitdown-studio/releases/latest)
+
+**[MarkItDownStudio-v1.0.0-win64.zip](https://github.com/SoonchanGwon/markitdown-studio/releases/download/v1.0.0/MarkItDownStudio-v1.0.0-win64.zip)** (122MB)
+
+압축을 풀고 `MarkItDownStudio.exe` 를 실행하면 됩니다. Python 설치 불필요, 설치 과정 없음 (Windows 64-bit).
+
 ## 실행
+
+소스에서 직접 실행하려면:
 
 ```bat
 run.bat            :: 콘솔 창과 함께 실행 (디버깅용)
@@ -162,3 +172,8 @@ python build_exe.py
 빌드는 PyInstaller `--onedir` 이며, torch/scipy/matplotlib 같은 무관한 대형 패키지를 제외합니다.
 빌드된 exe 는 파일 1개 변환마다 자기 자신을 `--worker` 모드로 다시 실행하므로
 타임아웃·취소·크래시 격리가 동일하게 동작합니다.
+
+## 라이선스
+
+이 프로젝트는 MIT 라이선스를 따릅니다.
+변환 엔진인 [markitdown](https://github.com/microsoft/markitdown) (MIT, Microsoft) 을 사용합니다.
